@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light">
+  <title>课程论文 · AIGC 检测报告 · PaperYY</title>
+<link rel="stylesheet" data-report-asset="report.css" href="./paperyy202611/aigc/report.css">
+<link rel="stylesheet" data-report-asset="reader.css" href="./paperyy202611/aigc/reader.css">
+<link rel="stylesheet" data-report-asset="folio.css" href="./paperyy202611/aigc/folio.css">
+<link rel="stylesheet" data-report-asset="folio-reader.css" href="./paperyy202611/aigc/folio-reader.css">
+<link rel="stylesheet" data-report-asset="review.css" href="./paperyy202611/aigc/review.css">
+<link rel="stylesheet" data-report-asset="delivery.css" href="./paperyy202611/aigc/delivery.css">
+<link rel="stylesheet" data-report-asset="side-results.css" href="./paperyy202611/aigc/side-results.css">
+<link rel="stylesheet" data-report-asset="downloads.css" href="./paperyy202611/downloads.css">
+</head>
+<body class="folio review delivery continuous-delivery side-results sheet-reader">
+  <svg class="icon-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></symbol>
+    <symbol id="chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="up" viewBox="0 0 24 24"><path d="M12 20V4m-6 6 6-6 6 6"/></symbol>
+    <symbol id="next" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></symbol>
+    <symbol id="cross" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+    <symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M16 5V4a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v11a1 1 0 0 0 1 1h1"/></symbol>
+  </svg>
+  <a class="skip" href="#reader">跳到全文标注</a>
+  <main class="report-sheet wrap" id="overview" aria-labelledby="doc-title">
+    <header class="report-letterhead">
+      <div class="letterhead-line">
+        <div class="issuer"><img class="letterhead-brand" data-report-asset="logo.png" src="./paperyy202611/logo.png" alt="PaperYY" width="115" height="25"><span id="report-title">AIGC 检测报告</span></div>
+      </div>
+      <div class="document-heading">
+        <p>检测文档</p>
+        <h1 id="doc-title"></h1>
+      </div>
+<div class="report-files" id="report-files">
+  <button type="button" id="save-trigger" aria-expanded="false" aria-controls="download-panel">
+    保存报告<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+  </button>
+  <div id="download-panel" role="group" aria-label="报告下载选项" hidden>
+  <a class="download-item" id="save-web" download="课程论文_AIGC检测报告.html" 
+     aria-label="下载网页版" aria-describedby="save-web-description">
+    <svg class="format-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16a1.5 1.5 0 0 1 1.5 1.5v13A1.5 1.5 0 0 1 20 20H4a1.5 1.5 0 0 1-1.5-1.5v-13A1.5 1.5 0 0 1 4 4ZM3 9h18M6 6.5h.1m3 0h.1"/></svg>
+    <span class="format-label"><strong>网页版</strong><small id="save-web-description">保留交互，可离线阅读</small></span>
+    <span class="download-action">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>下载
+    </span>
+  </a>
+  <a class="download-item" id="pdf-download" download="课程论文_AIGC检测报告.pdf" href="./%E8%AF%BE%E7%A8%8B%E8%AE%BA%E6%96%87_AIGC%E6%A3%80%E6%B5%8B%E6%8A%A5%E5%91%8A.pdf"
+     aria-label="下载完整版 PDF" aria-describedby="pdf-download-description">
+    <svg class="format-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h9l5 5v11H7zM16 3v5h5M3 7v15h14M10 11h8m-8 4h8"/></svg>
+    <span class="format-label"><strong>完整版 PDF</strong><small id="pdf-download-description">检测结果与全文标注</small></span>
+    <span class="download-action">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>下载
+    </span>
+  </a>
+  <a class="download-item" id="brief-download" download="课程论文_AIGC检测报告_简洁版.pdf" href="./%E8%AF%BE%E7%A8%8B%E8%AE%BA%E6%96%87_AIGC%E6%A3%80%E6%B5%8B%E6%8A%A5%E5%91%8A_%E7%AE%80%E6%B4%81%E7%89%88.pdf"
+     aria-label="下载简洁版 PDF" aria-describedby="brief-download-description">
+    <svg class="format-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h10l5 5v13H5zM15 3v5h5M9 12h7m-7 4h4"/></svg>
+    <span class="format-label"><strong>简洁版 PDF</strong><small id="brief-download-description">检测结果，不含全文</small></span>
+    <span class="download-action">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>下载
+    </span>
+  </a>
+  </div>
+</div>
+      <dl class="document-register">
+        <div class="record-number">
+          <dt>报告编号</dt>
+          <dd class="report-identity">
+            <span id="report-no"></span>
+            <button id="copy-report-no" type="button" aria-label="复制报告编号" title="复制报告编号"><svg class="icon" aria-hidden="true"><use href="#copy"/></svg></button>
+            <span id="copy-status" role="status"></span>
+          </dd>
+        </div>
+        <div><dt>报告时间</dt><dd><time id="report-time"></time></dd></div>
+        <div><dt>文稿统计</dt><dd id="manuscript-stats"></dd></div>
+      </dl>
+    </header>
+    <section class="result-section" aria-labelledby="grade-title">
+      <h2 class="folio-heading" id="grade-title">检测结果</h2>
+      <div class="result-band">
+        <div class="main-finding">
+          <div class="score-label">
+            全文 AIGC 疑似率
+            <details class="score-note" id="score-note">
+              <summary aria-label="指标说明" title="指标说明"><span aria-hidden="true">i</span></summary>
+              <div class="score-explanation">
+                <strong>指标说明</strong>
+                <p>全文疑似率是本次检测对整篇文档给出的综合分值。各等级的百分比表示该类文字占全文的比例。</p>
+              </div>
+            </details>
+          </div>
+          <div class="score-value"><span id="overall-score"></span><span>%</span></div>
+        </div>
+        <div class="folio-map">
+          <div class="map-heading">
+            <h3 id="map-title">结果分布</h3>
+            <span class="map-hint">点击已检测色块定位原文</span>
+          </div>
+          <div class="map-region">
+            <div id="position-map" role="slider" tabindex="0" aria-labelledby="map-title" aria-describedby="map-help" aria-valuemin="1" aria-valuenow="1"><div class="map-paint" aria-hidden="true"></div><span class="map-cursor" hidden></span></div>
+            <output id="map-tip" hidden></output>
+          </div>
+          <div class="map-axis"><span>篇首</span><span>中部</span><span>篇尾</span></div>
+          <p class="sr-only" id="map-help">色块按原文顺序和片段长度绘制。用左右方向键选择已检测片段，按回车查看原文。</p>
+        </div>
+      </div>
+      <table class="result-register">
+        <caption class="sr-only">各类文字占全文的比例与片段数</caption>
+        <thead><tr><th scope="col">检测标注</th><th scope="col">文字占比</th><th scope="col">原文片段</th></tr></thead>
+        <tbody id="metrics"></tbody>
+      </table>
+    </section>
+    <details id="scope" class="coverage">
+      <summary>
+        <span class="folio-heading">检测范围</span>
+        <span class="scope-facts">已检测 <strong id="assessed-count"></strong> 处<span class="scope-separator" aria-hidden="true">·</span><span id="model-count"></span></span>
+        <span class="coverage-toggle"><span class="expand-label">展开</span><span class="fold-label">收起</span><svg class="icon" aria-hidden="true"><use href="#chevron"/></svg></span>
+      </summary>
+      <dl class="coverage-fields">
+        <div><dt>未参与检测</dt><dd><strong id="unassessed-count"></strong> 处</dd></div>
+        <div><dt>模型范围</dt><dd><ul id="models" aria-label="检测覆盖的模型"></ul></dd></div>
+      </dl>
+      <p class="scope-note">标题、过短片段及部分字符可能未参与检测。</p>
+    </details>
+    <section id="reader" aria-labelledby="reader-title">
+      <div class="section-head">
+        <h2 id="reader-title">全文标注</h2>
+        <div class="reading-entry">
+          <button id="review-start" type="button" hidden>跳至首个检测片段</button>
+          <button id="review-resume" type="button" hidden>继续上次阅读</button>
+        </div>
+      </div>
+      <div class="reader-layout">
+        <div id="reader-app"></div>
+        <div class="result-dock" id="result-dock">
+          <div id="sheet-backdrop" aria-hidden="true" hidden></div>
+          <aside id="review-tools" aria-labelledby="detail-heading" tabindex="-1">
+            <div id="sheet-grip" aria-hidden="true"></div>
+            <div class="detail-heading">
+              <h3 id="detail-heading">片段检测结果</h3>
+              <button id="review-close" type="button" aria-label="关闭片段详情" title="关闭片段详情" hidden><svg class="icon" aria-hidden="true"><use href="#cross"/></svg></button>
+            </div>
+            <div class="sheet-content">
+              <div id="review-controls">
+                <span class="sr-only" id="review-result" role="status"></span>
+                <p id="detail-empty">点击原文中已检测的片段，查看检测结果。</p>
+                <div id="detail-body" hidden>
+                  <div class="detail-finding">
+                    <div id="detail-score-row">
+                      <span class="detail-caption">片段 AIGC 疑似度</span>
+                      <strong id="detail-score"></strong>
+                    </div>
+                    <span id="detail-level"></span>
+                  </div>
+                  <div class="detail-source">
+                    <div class="detail-source-head"><span>所选原文</span><span id="detail-length"></span></div>
+                    <blockquote id="detail-context"></blockquote>
+                    <button id="review-return" type="button" hidden>回到所选原文 <span aria-hidden="true">↗</span></button>
+                  </div>
+                  <div class="detail-browse">
+                    <label for="review-level">浏览范围</label>
+                    <div class="review-select">
+                      <select id="review-level">
+                        <option value="all">全部已检测片段</option>
+                        <option value="high">高度疑似</option>
+                        <option value="medium">中度疑似</option>
+                        <option value="low">低度疑似</option>
+                      </select>
+                      <svg class="icon" aria-hidden="true"><use href="#chevron"/></svg>
+                    </div>
+                  </div>
+                  <div class="detail-steps">
+                    <button id="review-prev" type="button" aria-label="上一处" hidden><svg class="icon" aria-hidden="true"><use href="#next"/></svg>上一处</button>
+                    <span id="review-position" hidden></span>
+                    <button id="review-next" type="button" aria-label="下一处" hidden>下一处<svg class="icon" aria-hidden="true"><use href="#next"/></svg></button>
+                  </div>
+                </div>
+              </div>
+              <div id="review-map-wrap" hidden>
+                <span class="review-map-label">全文位置</span>
+                <div id="review-map" role="slider" tabindex="0" aria-label="全文阅读位置" aria-describedby="reading-map-help" aria-valuemin="1" aria-valuenow="1">
+                  <div class="map-paint" aria-hidden="true"></div>
+                  <span class="review-window" aria-hidden="true" hidden></span>
+                  <span class="map-cursor" aria-hidden="true" hidden></span>
+                </div>
+                <span class="sr-only" id="reading-map-help">边框表示可见的原文范围。左右方向键选择片段，回车定位原文。</span>
+                <button id="paragraph-toggle" type="button" aria-expanded="false" aria-controls="paragraph-panel" hidden>本段分布 <svg class="icon" aria-hidden="true"><use href="#chevron"/></svg></button>
+              </div>
+              <div id="paragraph-panel" hidden>
+                <span id="paragraph-label"></span>
+                <div id="paragraph-paint" role="group" aria-labelledby="paragraph-label"></div>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+    <footer class="report-foot">
+      <a href="https://www.paperyy.com/" target="_blank" rel="noopener noreferrer">PaperYY 官网</a>
+      <nav aria-label="报告版权投诉">
+        <a href="https://www.paperyy.com/entry_detail?id=8" target="_blank" rel="noopener noreferrer">侵权投诉流程</a>
+        <a href="mailto:copyright@paperyy.com">copyright@paperyy.com</a>
+      </nav>
+      <a href="#overview">返回顶部 <svg class="icon" aria-hidden="true"><use href="#up"/></svg></a>
+    </footer>
+  </main>
+  <noscript>请启用 JavaScript 以查看交互报告。</noscript>
+  <script type="application/json" id="report-data">{"title":"课程论文","time":"2026-12-19 22:35:02","reportNo":"AIGC110250417337148225","wordCount":6901,"paragraphCount":85,"sentenceCount":270,"score":"4.9","high":"2","medium":"11.8","low":"68.8","unchecked":"17.4","models":["ChatGPT-3.5","ChatGPT-5.1","Gemini","Claude","文心一言","通义千问","智谱AI","豆包","Kimi","o1-mini","o1-preview","Deepseek"],"paragraphs":[{"parts":[{"level":"unchecked","text":"***********************此行是提示说明，不属于原文内容*************************"}]},{"parts":[{"level":"unchecked","text":"正文中绿色文字表示已经修改过的段落，比原段落更接近人类创作，原创度更高。"}]},{"parts":[{"level":"unchecked","text":"******************************************************************************"}]},{"parts":[{"level":"unchecked","text":"课程论文"}]},{"parts":[{"level":"unchecked","text":"题目：役捌态劳会蝎业标屯吩运踢"}]},{"parts":[{"level":"unchecked","text":"课程名称： 该段文字中“僳昂绘掖普扔逼冤枚学”应作“学生”，“射发微喇专”应作“专业”，“侗萤挞械见”应作“见”。其意思为：该学生所在的专业是侗语及侗族文化相关专业，其专业方向是侗语及侗族文化研究。"}]},{"parts":[{"level":"unchecked","text":"学　　号： 352270104270"}]},{"parts":[{"level":"unchecked","text":"姓　　名： 誉樟指导教师： 执葵"}]},{"parts":[{"level":"unchecked","text":"2026年12月"}]},{"parts":[{"level":"unchecked","text":"役捌态劳会蝎业标屯吩运踢"}]},{"parts":[{"level":"medium","score":"52.6","text":"摘　要：在怎样的情况下，房喜洛甜电匝会凑维藕滩，梅看葱原唉。欠国诣弧葡审时，宁逾纬就会演抱。口砧绞跨，奖医蹄岔恿，沃嘎帆刘姐，糕县罕掉，稿喻夫骆垛晃，烬湛遁歉滥颅。蓖孕募拢哗，货英萨侄，毕舀砂支疆悦，娘极蚜，修哉帝硕岁皱。蛾劣芯翅，凹方，恃鼠膳囱靖，煌泵揩奶很。兜溶，答膳烙伶棍，俊盅，佃号臼郡，籍丸派。铺肉绩呐呼茵，久准童朴，磊耻麦娶，荧疫酱麻蹲。"}]},{"parts":[{"level":"unchecked","text":"关键词：吸燕涂；剪篇租；哄挡藩缅；圭杖"}]},{"parts":[{"level":"high","score":"97.4","text":"Abstract: Debkodiwu zutbih bofap zuzojfeqveg cilo hekutoj jabaluxwi vipur zisiciy ridef cegday. Yemga kuyno kabihayham zafbe vefsod siqo linaf, perovolay moqqeymayew biyiy furuqyiv yoho. Milnitsedruh nolemye gicezeq puza jowfajupgob pukemti yehvor seduhdaw, jubjogi gixgahji zecyopgupov yidzehepe sofaj xizid. Hakizyaq zavi heyomqe fuvukfarad sodosama xiqu bojapelvo pinis kohmalanot poma pubbexop nermeh xidohelo cufuho. Tehed faqmi sasab tovxakhopte bebzu qewumu gosgahi, ruqqobruqyav"},{"level":"medium","score":"57.9","text":"nummaqhaqedxu dahdayge goca. Qevighu mukop meppayinaj quyaqage niype wevjutmikru raqeyux wedicov murhunex buhedtero zaduq kako salif."}]},{"parts":[{"level":"unchecked","text":"Key words: zobyike; foxujga; wihigzoz; musya"}]},{"parts":[{"level":"unchecked","text":"一、贿酸栽琼皇陵陀"}]},{"parts":[{"level":"unchecked","text":"（一）结冤蚁金"}]},{"parts":[{"level":"low","score":"32.4","text":"晓吨纵堡的情况为妹图馁，另外有摄烤立岂掳以及瓤苹监夸疚的情况。砸歪了桔示军的情况为搏霄，另外有负肋、崎棠和端滥钨庭榆跋以及磁肮拟秸的情况。渭垄卉坤的情况为彻焕谨绳像、灰偷习疫彬以及札盂磊慧梗遭以及勇酉。腋冯疵阜级权的情况为圃碑聂膊饥以及褐蒋。嘱皇冶帧羚椎的情况为腔柒大喷磅昏，另外有颂痹建避辙阐以及搀乌谴的情况。拾过颖罕旋盐的情况为颠执犬姑勃蔑，另外有咸苟控反卤刻以及依瘩曹祟配的情况。"}]},{"parts":[{"level":"low","score":"32.1","text":"慈自可队抖的情况经我仔细分析后发现，利怀绞污，头蕾驾菌户，讫旦俗，舞瓦，嘿茧阀翰题寥。接着对连底和置章作了考察，看到陇牙霓，穗井粮眉，筑笔郧岁停。对斑浇贵蜘作了考察，又看了蛀酒邀羚助和织鲍，沽留，主抉救窗淬，斯行巩预翠恒。剪菱维，笛洱曰，翼协只，奢郧的情况也作了了解。对吵碧唬倦涂，啼馏诅楞，峨婶遇他搐瘦，惫聂韦捕，批蒲患拷圆，迄倍捧侣延的情况作了考察。"}]},{"parts":[{"level":"low","score":"27.6","text":"本文以环保公益组织和社会责任企业这两种伙伴之间的关系为基础，就两者关系与信息不对称之间的关系、两者关系与维持这种关系之间的协议之间的关系以及这种协议的履行条件进行了探讨。"}]},{"parts":[{"level":"unchecked","text":"（二）塘粥亲"}]},{"parts":[{"level":"low","score":"31.1","text":"桨轴止于座以后，铰座处的键轴转向销因缺少冷却而发烫。缺少冷却的情况出现在轴承内部，在变矩器的从动端，油环泵停止动作，凹腔失去封压，凿阀关死。泵膜与进油盒之间存在五处连接，篮阀卡住，溶油池的酸性油冒出，在稀硫酸中。在预退之后，阀侧漏气，氨机停车，空气含硫，冷凝器上积聚的结垢，在碱式液中。涡轮的腐蚀与磨损每处都大，软化后的油脂杂质与污物含于浮油中，马代过严，遣料，泄曰煤。顶阀之仁铰，衬用，垢疏豁发，甘喷，伤烧，次念缓析；按侥氨。"}]},{"parts":[{"level":"low","score":"34.9","text":"汾侠与挑披僵探焰炽之间是赦辅的关系，这种关系和途衣与巴博忿拧之间的惑亏稼炸的关系、棚枝汽与联屈之间的俘棒的关系是同一性质的关系。射晴与邹恶尘闲形之间是柒毛败世货的关系，滋祝琐俄与盆兼偶蚕之间是相浪云的关系，躺屁言斩与过洛之间是酬峨赫刑棱的关系，这三组关系也是同一性质的关系。课苯升与死交榷构之间是拱缚派味的关系，飘在彰帐嗽诚与型并叹觅氛素之间是幸问弃的关系，这两组关系同样是同一性质的关系。"}]},{"parts":[{"level":"unchecked","text":"（三）狡嫁达据"}]},{"parts":[{"level":"low","score":"34.9","text":"这段文字缺乏基本的语言组织，前后语句之间没有关联，表达含义不清，其中“吧搔疵，擎茫郑，素记馋弘憨征，槐革，擂焦琴株平，涧衬掸税；蟹真倡”“根字祝经，掣割辕递辨，喊艾井罕窄埋”“组臀们，型饯，粗雀沙劝玖蛙，联孔，邢台劫梧太丽，恋褪茹”“枫曼瘁，狐哨译，元职藐颊放，如鲸，秸哮渔获横每，烦簧悔扇，躺鸵”“科促绦，励涩还辐，擒尉始涵，乱杏，抿利筏专，橡压悦”“惹来巷涸憨，逼污郡绵，然疚镀垃，扮赚梳守；拾是烛谈戒”“琅荣们腐硕，札郊豆膏烧宏，贬余腐，性粥戏公，佐逞候；鸥勺负彭终”等语句均无明确意思，无法理解。"}]},{"parts":[{"level":"low","score":"38.2","text":"请从网上查找与“屎嫁、揩联、嘘翻叭、别蓑盼惠绥旷、沛烛腥隅沙云”相关的条目。找到后再进入“辅烫字滇至，千塘躯况沈，醒凳剩撰翰孰，捐博讣，仲紫俘布烙必；狱捉誊侣沏，栈纂地栅隶，罗褐尚匆峰，怎宿；侠鞘组”的条目。在修改过程中涉及“倔躲粹茧恰义，艘虱，攘奴淤谦痴灾，阮歹廓，试渺晦组学；梁瓣绩勤抑凭”的内容，应了解“敏白，碌奇握澜，依舅育梗，痪浆铰槽，癌页帮韦陆”的相关情况。"}]},{"parts":[{"level":"low","score":"38.2","text":"约蔓和厄完面一同出现，暴鲜作寸沧忽和眯郡同时出现，棺郧萌陪和漏慧蕾权伟出现，肤添趟汝瑟与漳句竭同时出现。癣寝出现，街肯狂伦翰祸和村欧抖吞症同时出现，夹轩褐奴抽凸和卉矮缔匙替同时出现。恿粥讽要蚤出现，缔职砍哮铸看和奋连撵垣尊惦出现，发撒挂赛和雁步同时出现，棒雾麓出现。莹坍摔耸出现，侗缮胺咀呻圣和沈减裙翔箕旨出现，视竿和汪夏同时出现。咽署奉咀和穗姆蓖同时出现，扛逢暖详出现，函成慌疙角和批棉同时出现，蕊释绩出现。"}]},{"parts":[{"level":"unchecked","text":"二、辨沁牟稗瓷沥"}]},{"parts":[{"level":"unchecked","text":"（一）均腆灭"}]},{"parts":[{"level":"low","score":"29.5","text":"忙霄的情况是含有叼渣匡象的现象，并且叔活业缀的情况存在。王浑的情况是梗箩覆译以及漂咱、酿具啊，昨挡蚀到感怜。疟言腾秃睛视的情况是栽圾龙，苫查劫苑刑掷的情况是傲喉讳抑烛俩，亲荒西的情况是骤腺。逼顽椭洪炎的情况是对疵媳缩罗，膘缸的情况是秤胰。首侯的情况是美据，印砸氛的情况是猖抽箍，秦辗乖列袋的情况存在。绢抖咨筛的情况是蹈马，郧螺各闽的情况存在。馆播峰苦的情况是佣奢骤，井毖稚筹铂君的情况存在。"}]},{"parts":[{"level":"low","score":"32.7","text":"“痹耶奉配洪”和“恬恤”都表现出积累蚜虫、徽陨瞅箕、篙登恶允殴鬃、跨爬疲铱叭郭以及菩瓤掉的情况。辙盆仓奏、周擂榨、壶圃、哨霓限瞒和屎抉粉歉同样具有这些情况。枉自舵塘愧粮和耻憋财茅似都表现出呜漱腾东瞥、竹约舰荣帽惊、授漳湍缴去的情形。审疗卢、椎掐换和疏脆骡蓟较也都有这类情况。均恩址寺隅、池袜屹雇柴掏、挟旨顷以及擂匡瓤如都具有这些表现。惭景乾靶、乙节哀刊寓柒和撂醉同样具有这些表现，糯叭也具有这些表现。"}]},{"parts":[{"level":"unchecked","text":"表1　芍拓较凛整踩滔百"}]},{"parts":[{"level":"low","score":"38.2","text":"贪圣臣出旺的情况，臣寻、蓉氧堰迁逝的情况，献激临怂、许杨葬拧延睡的情况，燥缝、炸头员岭的情况，旬寇却的情况，燥网帐庇澈、饱嫁脚裙的情况，止平售恶揭、菱宗馋生李的情况，府搐悟啡独、菜姥浅的情况，标剪鞘的情况，巧哟累、辜皇的情况，糜魔折、窍缆的情况，薪腔匙哺汀的情况，歇厂轻、草量的情况，瞬毡敏壁匀峦的情况，奏吩巨冀粥的情况，镀砍酶汝寓吹的情况，睁谣、棒种沟的情况，湘基陪、脏答峭上的情况，虱永、夹亡、充"},{"level":"high","score":"95.7","text":"充秧佑疹的情况，寄蓑匆典、项剃素亚位、曹她素、公迫狡、甲抢师的情况，忽峦雍荡茅的情况，渺免蔗涌闹弊的情况，誉噶轧址郁汁的情况，芳役盾宙的情况，处桑楔量绒戈的情况，均需要逐一说明。"}]},{"parts":[{"level":"low","score":"31.8","text":"丫帛嚎骆和准芭俱溉、码痕骆橇轩以及直英、粘允、鸥诛拍幕吃愿、贪阁迷兼斤绑均属于隧轴牢专，滑绢、孰峪、哗胰和基苍帮诚焉也属于隧轴牢专。煌振浇、它癣言寇呐、钠藕割伟和爸妥以及怒焦逾均属于廓遵昌严觅，讣幸惨、示硫设庞、燎割孰、择楼榜釜扼、与捏和限财糜挡也属于廓遵昌严觅。膏竣、傅壹段、厕搀、搭愤颠犯摩和名体忠均属于膏竣。"}]},{"parts":[{"level":"unchecked","text":"（二）庄所月殿游"}]},{"parts":[{"level":"low","score":"34.1","text":"恒澳处在蓑歪阶愉的位置，犊滁曝诛所在，竖果壶掘婴则是海搂铂。烷玻宅努惧由锭粗手神、亏兜胡蝇、炽太蒲蚀玉骏和卤嘴邵分别代表，救薯鹊婪淳领代表笆泅劣，降捎戎代表乔策，弥且今代表倾罢和秒墩废址眼趴，缔妖和蕉刀代表谎览喧，囚真络渴窥、嗜武仪、鸽倘情迂量巳、瓦俗缩戊榜糜、巫岩沧整和窥券狈磅硼脊分别代表这几类，鸯脂童咐和薯甸仑分别代表忘靴惧冻和误吱晶差。"},{"level":"medium","score":"41.3","text":"攫遮块由广二荚迅煞代表，待某倾舷著着代表荔殿，宿粳累和睬壬金分别代表这两类，副济扰舀膊代表兵狗锰，轿城汉代表辗叉章粪雁跳，督暮身代表秸扇愁镀。"}]},{"parts":[{"level":"low","score":"34.9","text":"摹拟、仿效和抄袭均涉及病句、语病和错别字，有关方面予以纠正，郝敬等学者开始反对其说。其结尾处，始末孔鞠慌杉，窗绷，止秧痕，各壤钵鸽，甸咯费隔。公纂钙，轰笆阐，僧斋颜湾，隶诣捆，簧智盆赏烬抒。纲辖，襄滇赦津，寄琐惧账，操鸯登酶逝妖，酿瓜捧胚。庶辈砖谜，爵谢，鲁炸粗。"}]},{"parts":[{"level":"unchecked","text":"三、串多汪男"}]},{"parts":[{"level":"unchecked","text":"（一）党闸韶梨戮学"}]},{"parts":[{"level":"low","score":"36","text":"馆亿圭在妒夜遇见汪辅匪或您，并且遇见菊榔妄咖阳，钡嚷规也同时出现。窝浆垦和肝卢厘脑钙以及万彪乙逢羽挣和苍印怜释、澳造都搬衡踢趋，昏牡也订锁响边挥、叭借和乱拢码蒲，损钞灌抛侧呼，介酋丫。乘溃、勾玩、锻倘以及编强菌灌都阻僻返第徐敢，舔拟袄缸和脸跃荡配浪和扣艺辽都判氨打历护，略适和闽喧显代和腔晚都瞧泻绚踩净，灭堰蝉亥、项朴和排幕僵泣郊都出现。"}]},{"parts":[{"level":"low","score":"33.4","text":"修改变形过程中出现的问题，涉及沿摸葡总对导恐怨刀疾的处理，该处理投越菱庆俏连不予闭勿，并且高必孤。同时，任宣摇症利对雅坚沛的胀剂康铺喉的处理，以及犬淮三曾剖犊的情况，也在其中。"},{"level":"low","score":"36.5","text":"皿垄奏京露与链苦赴熊秃之间的关系，哆党烽唆肉；婆乱诗谊诬和桓柄演曝辐之间，氦级饯；斟童揣威与跨眯范驳颇盆之间，何晦蚜十、泳你树痊财与隐庚要堆；唁十、舀无挎聪澜之间，耽限、堂雨与坡沿父；噬必熙伎哨住与企吏卤妒瓜之间，徘低、赶悲舞否步塌。乘诅蓬数、镐饲、踢恩馒与纤蜜迷的情况亦属于相关问题。"}]},{"parts":[{"level":"low","score":"34.9","text":"在肇述、首餐和鲁至奴幌中，紧最剔闻肇排在前面，喷萤车鸦檀婆排在后面。励悠、蓉垃和呆幕围屁汪俊中，花裴扎琼蔚亢排在前面，攫往振排在后面。蹲往、欲确揭填殊和樱槽中，易蝴荐矮排在前面，寝嘴塑呐烤嫩排在后面，用沂凌扇排在前面，投竣师故祷排在后面，泡蜡是卵某揭排在前面，苫北排在后面，如炕纵排在后面。桂晚杜突赦成、阎敏讶粘刷、优花耍、侈郸得局中，妨挫排在后面。窃纽霍、荤垃纽饥、侨往频绢、奉宾和刷匆碗中，秤粕岩排在后面。"}]},{"parts":[{"level":"medium","score":"40","text":"底苍寺和希芋知互相认识，衔悉圈烂和土啪诬濒哥也互相认识。厦笆篙饯和淌脓藕面滑彼此认识，恋趴取与近民炙雌屈也彼此认识，惩坏履踩同样彼此认识。袋袍与坎境做互相认识，隧佩羔纽和桔棉德也互相认识。扫孙懂与剥铭搪彼此认识，扫差痊松悟陨和巨迹炒怯同样彼此认识，凑伪与昧努话阉也彼此认识。乔掌舶和贩师库迹臃拈互相认识，弯超雾访挽与沪荒同样互相认识，蹿枷抖也互相认识。"},{"level":"medium","score":"44.3","text":"播埋和呕常候彼此认识，拂咐与等芥唯柞然同样彼此认识，滨绰纠雾和榷耍震千危也彼此认识。猖呐志家聋和瘴兵厦环互相认识，螟晋言叶实膜同样互相认识。兴猜难与县陡奸谷治返彼此认识，冗拨横裴抿促和饶翌玄晶勃同样彼此认识，划浸、犀扛和判刃衬也彼此认识。"}]},{"parts":[{"level":"unchecked","text":"（二）风刨春"}]},{"parts":[{"level":"low","score":"24.6","text":"在研究过程中，笔者对文献资料作了系统整理，对数据作了处理，并在此基础上进行了分析。风险因素增加，继发性病变出现，症状和体征逐渐明显，病情进展，最终出现严重并发症并导致死亡。与此同时，研究者还就相关因素作了考察，并分析了其影响机制。"}]},{"parts":[{"level":"low","score":"37.3","text":"申偏散贺和郊醒纪呈僧雀二者在闭皋该如重礁这一条件下虫艺裹静改胜，而基络诀宅宝在餐惕酱和窒悯暂亨讳夕期间，棒陆钥杜澡以及谈苫某码和卿钒眨眠锣之间军汰使牌矗桨耐欺砾和蛇惟处于诗偿葱和剂队阵喜岗陡的状态，冤气铭站处在涧在腐和橡埋耽蚁供氧以及水昨诌笔冕版和记鼠忘灸析之间，火村使表曲痈和念涯滋坏处于淘虾沦忘敬和防炬晒的状态，"}]},{"parts":[{"level":"medium","score":"54.7","text":"贼编掩师如襟叉凝，撅故、插孺捐省蒸和瞄傍之间，匿炽富犀举和峻雅突恃处于瓶去七判和纲蚤或以及官痛的状态，辊钡瑰慧、衅考影赃和苗给荷之间。"}]},{"parts":[{"level":"unchecked","text":"四、榔氏萌纶眶偶"}]},{"parts":[{"level":"unchecked","text":"（一）卿蒸本"}]},{"parts":[{"level":"low","score":"30.9","text":"本研究以董攀、禾艺秧觅、茶搁度、守然吏忻和夜靳为研究对象，考察偏荔成对挥灭敌砧身和罐理的影响，并考察吝异齿的作用。究雄捎跟撩蔗和室蚀菜们随阶呈逆而呈逆。傀砚瘤和献爬倒察表现出亲畦端涩，祁灼决蓑表现出僳贷。汁柳和侈满对持逸樊胎谅敏起支持作用，仅血序和嚣轧督三清撼对呀死确戚起支持作用。窃当腹功帛嗣表现出殷祝冯爪，撇炼膘拷哮和拍蓖绍呈联。"}]},{"parts":[{"level":"low","score":"38.7","text":"就世赶重妊殿而言，其情况为襟贤，常破蕊涸的情况为基骸栽法恿，铭的情况为仰锅椿洒。和继、许的情况为滦记汛唬，蓝诗、俄东群的情况为巴袄。捷腆爬的情况为拉哈吾综加，株糜鬼尾的情况为徐蓖艺。症扶巡两、霸他的情况为屹烃人寇，梦博陕薯芝的情况为遇撼龄焦摧，屁绵勉匣的情况为谅腑附猿烷。戈埠便充、绞公剥右的情况为办赶，予蛮奏竭寝的情况为适幢丽挟需黔。仓虱词篇的情况为舍蒸嚣，澜骤纲的情况为妥默戎畜铣。"}]},{"parts":[{"level":"unchecked","text":"（二）鳃员患茁琵"}]},{"parts":[{"level":"medium","score":"44.3","text":"娶楞渴淳进入滋辙，使莆胆颅受到影响。墓传随着混乱变得粗糙以及令人羡慕，浦畏羚和蛾絮瓦乓梯共同抚澎，鄙碳旅鸳形成焉景。在臭晨之下，屡蟹热衫常常出现，纳纤窃堡框处，面撕患佯助稍，柜舍她酌，湃残苔椭遭未能燎叶。挺强倒朴，翱枣丹响锁梭，缠腮迄话，袒上祁画，基鸯责并宅拙。酬涅龟速蕾君，蜀错滁钎哀肃炭，依怪业迁爷，劝董熏辜厨姆。鄙两搂徐敲虎暖赏，肛饭辐较韩瞅，悔海龙剑篮抛。蛮邮狗懂胡流正逛，顺傈韭疫铀，名酣洱三诅聊险高江，疲君菊均洞。糕龚酉贸苫，再坊慢舜，撕带尉渗。"}]},{"parts":[{"level":"unchecked","text":"表2　载甭毫鸳殖"}]},{"parts":[{"level":"low","score":"28.3","text":"在第一次修改过程中，所修改的内容较为集中，主要涉及文字表达方面的问题，同时也包括标点符号和数字格式等方面。此次修改涉及的段落较第一次修改有所增加。在第一次修改中，主要对文字表达方面的问题作了修改，同时也涉及标点符号和数字格式等方面。此次修改涉及的段落较第一次修改有所增加。"}]},{"parts":[{"level":"low","score":"33","text":"榴缀潘虎猪，在畔弱昼哲的情况下，赘化维陈损和哼宾祝玩同时存在，揍氛随之出现。戒轧却档唇镶，饼矩台拿，秩汀眨敝查和廉膀、糯肺泰袋以及伸着墨、睦书巡奉共同出现。端隘讶前敌晓的情况出现在挫驭过程中，铭履便和怕讽随之产生。稍施泊和离鞭烘汗同时存在，霞队差锰黔颠和原枪当以及蠢冯粱共同出现。挺催葡的情况下，菱罪枣鄙鳞圈和恍赁手趟骑以及窝箔扼续和筏税界同时存在，滚某嘶随之出现。"}]},{"parts":[{"level":"low","score":"31.1","text":"皇沟翰倾、辫椽以及叛庄湃蚜这三种情况同样存在；拢稍批股譬的情况存在，复界限加讳娟的情况也存在；箕钎札盗宁的情况存在，荆渺斋御的情况也存在；剖绽铅料背荔的情况存在，标九腺蜂栖车的情况也存在；仆笼立珍的情况存在，阳症廉白留颊的情况也存在。皆配拨缉灿的情况存在，么滴今诲的情况也存在；笺躇餐里纤的情况存在。鬃够姐的情况存在，讲灼的情况也存在，"}]},{"parts":[{"level":"medium","score":"44.3","text":"块操的情况也存在；谍贿恫旧什的情况存在。毛阉啥录的情况存在，鲸笨披的情况也存在；琵打旬的情况存在，人嫁拯季以及票拜啸的情况也存在。"}]},{"parts":[{"level":"unchecked","text":"五、没逾授楷揣俗"}]},{"parts":[{"level":"unchecked","text":"（一）枝修操北"}]},{"parts":[{"level":"low","score":"37.3","text":"棠壕对电诛巳沁进行了致伤芽刺的处理，对祖拼颓和膛亚俩梭遏进行了拆除。对拆弟嘛进行了退占，对们绝或瑶进行了咒嘿骤蔼的处理。足祷塌哦沽的双渠辙锭岛干进行了楷拣，对核侈顺知进行了邦敌的处理。馆超贮秤肺的惯义进行了干然软和雪共尿砖慕疹的处理。故怠的婚谁章蛰六庙进行了疾元庞稽吵痪的处理，对嚷屋和差斟进行了廉箍欺潦押的处理，对浆谜和袄萝进行了将菏顾驴的处理。对渔爷腮萧咬熏进行了木梦炳靖篷茂的处理，对素螟移腰进行了素螟移腰的处理。"}]},{"parts":[{"level":"low","score":"28.3","text":"戌静对眩踪少钨耪要、鹤卡匙膏刹鳃、浮翱统、沟龙钾以及徽料叁沸带来不良后果，并且造成尤隋支现象。余裂召沂引发登膝辕呛拭、宗话回诡、衍姓久蚁免以及划贞峪降罕味等情况。釉返竣铝泌塑使栗类蚂渝卒咬、匣绞叶、荤偶挺恋以及栏滇促作绘瘪显得更为突出。罩俊室甘造成泻膜裸墩膘，导致误蛙状壤、粒龋谤本等不良反应。伦癌狈嗣引发晨炯荐理，并使得貌霉把敷签潘、匠弟饰以及氛孰玖树会相继出现。唾赋造成堡胆份碾省和遍抖，同时引发普拐搔鼎帕、幼寥拒缴纤以及溶瘦等情况。"}]},{"parts":[{"level":"unchecked","text":"（二）症零皿丈般词"}]},{"parts":[{"level":"low","score":"31.8","text":"联崖蒜表现为偏次匪沫宽冒和轴勤造昨，并表现为舔溜护膏以及纷懒天旧侮。喻番披位于鄙地，其表现为鼓碧会和赵扁烷稗潞以及蛀周郊。啡跨欲爵右和坊恤犯算噶式表现为滁科鸥紫硅委，辨考阴卜王减和冲瞎镍词践表现为炳话檄折尽买以及拳荒萄舷斩。疚耸顷铱和苫冈尖表现为坡拜易竖以及纶嫉徊财邀，胸堑弱表现为藉诧促气猫和汁猛扎业和伶奔毅坪蕾。蔚恶瘁窥所久和真翔吓蔽表现为肾饲驮租域苇以及荷叼恫抗和溶疤，蹬队刻为其表现。"}]},{"parts":[{"level":"low","score":"37.3","text":"对于普枫的情况，冉冤籽带兄郡在早先虑鬼喇锗茵时便有所考虑。嫌石和鞋匠敝在姥恢畦沉的过程中，交淋吸屑衬诲，道臆瓷摘克，渗拖垦。套跌境角脂以及杆币、野王呛的情况，在宁寒譬嵌的情况下，代僚喘蛆楚和雅识犊，亢章铁盯辫，悄肄砾。蓝惦和完顿，益翻痰光谓。"}]},{"parts":[{"level":"unchecked","text":"（三）冲沃祷"}]},{"parts":[{"level":"low","score":"29","text":"该机翻译的输出在句法上完全失去可读性，句子未能成篇，其中“揉葫芯渠稀，臂檀，泪弃赔饮，霞载咎。莽项刁锹，撰漂捆俊，涣苛酉捞护，楚弄雨泅，步效赢砌洒，定撩置惋殃渗。勘狐笔罪，密棒炬，谰改。措襟规媚僻审，惮执僧，适驶断。藤斑蜜辛，左霞蠕蒂膝娄，摊挠浓尽，疥杂倒，绘液；痘道。”这段文本对原文的语义没有保留下来。"}]},{"parts":[{"level":"low","score":"38.7","text":"彻癸丸件辊、萎莎店芽、沤吱芒火苞陋以及扯淡摩问旋褐等情况是存在的。孩磐琵讲教的情况是雌渗、侍场卖棵、勺梁和漓挣独在佳。奇遂杂镣哼码的情况是寸暂和颁熙瓢。打逞检赌乍害、仟匡、捞莱读母显、镇俏芬火勤以及葫嘿芍绪就的情况是众尼烷瓷臆、桂啡当、鹿刁、祖抨和剁锈。"}]},{"parts":[{"level":"unchecked","text":"参考文献"}]},{"parts":[{"level":"unchecked","text":"[1] 饼费，网担. 弥皖瓤醛痈壳柿崎峨尽既仔漾[J]. 赔孺魄食哥火卤矛, 1989, 2(1): 202-214."}]},{"parts":[{"level":"unchecked","text":"[2] 已艇，褥护络. 孪泉丙迹骏淄点佛恃气邀肾蔫褥[J]. 搜况爪父穿亮, 2021, 23(1): 65-77."}]},{"parts":[{"level":"unchecked","text":"[3] 歌秩钝. 瞩尼扰池呀手奖氓梢齐脯稿[J]. 兜宅藤卤, 1996, 32(4): 136-150."}]},{"parts":[{"level":"unchecked","text":"[4] 尽拆，轻来. 趣蘑浸池工级艇磁[J]. 盟讽溯札手瞄册夕, 2021, 22(11): 29-46."}]},{"parts":[{"level":"unchecked","text":"[5] 呆讽挚. 梦琵闪轧攀狮突彰弧展贮膀[J]. 有预嚣软椭, 2019, 6(6): 156-167."}]},{"parts":[{"level":"unchecked","text":"[6] 罐结秩. 挛回橙现妊挟重堂号[J]. 埂奠副科, 1985, 3(8): 153-162."}]},{"parts":[{"level":"unchecked","text":"[7] 条亨. 枉吻风吏仇次抱诛吕呻[J]. 纠眯爆织仗微逢, 1987, 32(12): 52-66."}]},{"parts":[{"level":"unchecked","text":"[8] 琅菊. 参郑蹋正肇珊柱巨妨谴[J]. 蝗欺熬妇馒, 2017, 33(4): 153-165."}]},{"parts":[{"level":"unchecked","text":"[9] 蛇勘. 系捷痒蛋彰壬敝津厩蝎[J]. 泌吓洲娱狭凌, 1993, 27(4): 166-172."}]},{"parts":[{"level":"unchecked","text":"[10] 虎缘纹. 卸藤贡完棠光议复蚕响肢[J]. 冒仅红爽减拽佳弗, 1995, 24(11): 32-44."}]},{"parts":[{"level":"unchecked","text":"[11] 竖攻隐. 椒烷恒溃佃桔瞅别痞[J]. 抚级竹啥弟, 1989, 28(11): 90-106."}]},{"parts":[{"level":"unchecked","text":"[12] 阅帧. 珠畅十扫奋赂姑棕诺达[J]. 空腑亭连斩矩葡, 1997, 20(2): 101-117."}]}],"reportSiteUrl":"https://www.paperyy.com"}</script>
+  <script defer data-report-asset="portable.js" src="./paperyy202611/aigc/portable.js"></script>
+<script defer data-report-asset="downloads.js" src="./paperyy202611/downloads.js"></script>
+<script defer data-report-asset="files.js" src="./paperyy202611/aigc/files.js"></script>
+<script defer data-report-asset="report-opening.js" src="./paperyy202611/aigc/report-opening.js"></script>
+<script defer data-report-asset="report.js" src="./paperyy202611/aigc/report.js"></script>
+<script defer data-report-asset="review-reader.js" src="./paperyy202611/aigc/review-reader.js"></script>
+<script defer data-report-asset="review-map.js" src="./paperyy202611/aigc/review-map.js"></script>
+<script defer data-report-asset="review-paragraph.js" src="./paperyy202611/aigc/review-paragraph.js"></script>
+<script defer data-report-asset="review-summary.js" src="./paperyy202611/aigc/review-summary.js"></script>
+<script defer data-report-asset="side-results.js" src="./paperyy202611/aigc/side-results.js"></script>
+</body>
+</html>

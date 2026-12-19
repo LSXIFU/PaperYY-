@@ -1,0 +1,11 @@
+.report-files { display:flex; align-items:center; gap:14px; font:500 13px/1.6 var(--sans); }
+.report-files a { color:var(--pine); text-underline-offset:3px; }
+.report-files a:hover { text-decoration:underline; }
+.report-embedded body.delivery { background:white; }
+.report-embedded .delivery .report-sheet { width:100%; max-width:1120px; margin:0 auto; border:0; box-shadow:none; }
+.report-embedded .letterhead-brand { display:none; }
+@media (max-width:600px) {
+  .report-files { gap:9px; font-size:12px; }
+  .letterhead-line { flex-wrap:wrap; }
+}
+@media print { .report-files { display:none; } }

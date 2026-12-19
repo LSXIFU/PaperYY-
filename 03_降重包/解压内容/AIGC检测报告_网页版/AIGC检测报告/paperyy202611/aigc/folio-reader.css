@@ -1,0 +1,26 @@
+body.folio .rr-help {
+  font: 12px/1.5 var(--sans);
+  color: var(--muted);
+  text-align: right;
+}
+body.folio .rr-paper {
+  max-width: 48em;
+  margin: 0 auto;
+  padding: 20px 0 0;
+  color: var(--ink);
+  font: 17px/1.95 var(--serif);
+}
+body.folio .rr-para {
+  margin: 0;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  line-break: strict;
+}
+body.folio .rr-para + .rr-para { margin-top: .85em; }
+body.folio .rr-para:has(> [data-level="unchecked"]:only-child)
+  + .rr-para:has(> [data-level="unchecked"]:only-child) { margin-top: .2em; }
+
+@media (max-width: 740px) {
+  body.folio .rr-help { font-size: 11px; }
+  body.folio .rr-paper { padding-top: 13px; font-size: 16px; line-height: 1.9; }
+}
